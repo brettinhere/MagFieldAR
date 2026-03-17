@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git -C /Users/brett/Documents/nextWorld/nextWorld remote -v)",
+      "Bash(gh auth:*)",
+      "Bash(git --version)",
+      "Bash(git -C /Users/brett/Documents/nextWorld/nextWorld log --oneline -3)",
+      "Bash(git -C /Users/brett/Documents/nextWorld/nextWorld remote add origin https://github.com/brettinhere/MagFieldAR.git)",
+      "Bash(git -C /Users/brett/Documents/nextWorld/nextWorld add .gitignore README.md nextWorld/README.md nextWorld/MagneticFieldScanner.swift nextWorld/ParticleFieldRenderer.swift nextWorld/ViewController.swift nextWorld/ContentView.swift nextWorld.xcodeproj/project.pbxproj)",
+      "Bash(git -C /Users/brett/Documents/nextWorld/nextWorld status)",
+      "Bash(git -C:*)"
+    ]
+  }
+}
